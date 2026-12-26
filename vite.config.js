@@ -8,5 +8,5 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
-  base:'/Do-Right'
+  base: '/Do-Right/'
 })
