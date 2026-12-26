@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Do Right
 
 Do Right is a simple to-do list app. Add tasks, mark them as done, filter your list, and remove tasks you no longer need.
@@ -52,3 +53,6 @@ Click **Remove** next to the task. This deletes it right away and can't be undon
 ## Built With
 
 React 19, Vite, Oxlint
+=======
+# Do-Right
+>>>>>>> dbc4d96d03f97843dfcb818544f05d8b1e7eeb78
