@@ -1,0 +1,121 @@
+/* DoList.css: draft styles for the "Do Right" to-do list */
+
+.do-right {
+  color-scheme: light;
+  box-sizing: border-box;
+  width: min(100% - 32px, 480px);
+  margin: 48px auto;
+  padding: 24px;
+  background: #ffffff;
+  color: #1f2933;
+  border: 1px solid #e4e7eb;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  text-align: left;
+}
+
+.do-right *,
+.do-right *::before,
+.do-right *::after {
+  box-sizing: border-box;
+}
+
+.do-right h2 {
+  margin: 0 0 16px;
+  color: #1f2933;
+  text-align: center;
+}
+
+/* Input row */
+.do-right form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.do-right input,
+.do-right select,
+.do-right button {
+  font: inherit;
+  border-radius: 8px;
+  border: 1px solid #cbd2d9;
+  padding: 8px 12px;
+}
+
+.do-right input {
+  flex: 1;
+  min-width: 0;
+}
+
+.do-right select {
+  background: #ffffff;
+  color: #1f2933;
+  cursor: pointer;
+}
+
+.do-right button {
+  cursor: pointer;
+}
+
+.do-right form button {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.do-right form button:hover {
+  background: #1d4ed8;
+}
+
+.do-right :focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Filter dropdown */
+.do-right > select {
+  display: block;
+  margin-left: auto;
+}
+
+/* Task list */
+.do-right ul {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+}
+
+.do-right li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid #e4e7eb;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.do-right li + li {
+  margin-top: 8px;
+}
+
+/* Pushes Remove and the status dropdown to the right */
+.do-right li button {
+  margin-left: auto;
+  background: transparent;
+  border-color: #fca5a5;
+  color: #b91c1c;
+  white-space: nowrap;
+}
+
+.do-right li button:hover {
+  background: #fef2f2;
+}
+
+.do-right li button,
+.do-right li select {
+  padding: 4px 10px;
+  font-size: 0.875rem;
+}
